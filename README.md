@@ -1,3 +1,5 @@
+Moved into https://github.com/FeatureIDE/FeatJAR
+
 # FeatJAR-gradle-plugins
 
 This repository contains build logic shared by several FeatJAR modules, implemented as Gradle plugins.
